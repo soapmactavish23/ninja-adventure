@@ -23,6 +23,11 @@ func _ready():
 	_textura.texture = load(
 		'res://actors/characters/' + _codigo_personagem[_personagem_selecionado] + '/spritesheet.png'
 	)
+	
+	if gerenciador_portais.posicao_alvo == Vector2(0, 0):
+		return
+	
+	global_position = gerenciador_portais.posicao_alvo
 
 func _physics_process(delta: float) -> void:
 	var direcao: Vector2 = Input.get_vector(

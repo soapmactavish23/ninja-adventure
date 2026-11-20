@@ -1,0 +1,4 @@
+extends Node
+class_name GerenciadorPortais
+
+var posicao_alvo: Vector2 = Vector2(0,0)

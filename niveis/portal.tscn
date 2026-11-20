@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cp6rxykcifr1k"]
+
+[ext_resource type="Script" uid="uid://b7ulsmyptbkd7" path="res://niveis/portal.gd" id="1_frhpy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ad613"]
+size = Vector2(35, 16)
+
+[node name="Portal" type="Area2D" unique_id=1393584200]
+script = ExtResource("1_frhpy")
+_cena_alvo = "res://niveis/nivel_floresta.tscn"
+
+[node name="Colisor" type="CollisionShape2D" parent="." unique_id=364586197]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_ad613")
+
+[node name="Contorno" type="ColorRect" parent="." unique_id=149430701]
+offset_left = -17.0
+offset_top = -8.0
+offset_right = 18.0
+offset_bottom = 8.0
+color = Color(0, 0, 0, 0.65882355)
+
+[node name="Mascara" type="ColorRect" parent="." unique_id=1062241571]
+offset_left = -16.0
+offset_top = -7.0
+offset_right = 17.0
+offset_bottom = 7.0
+color = Color(0.8789507, 0, 0.17816809, 0.65882355)
+
+[connection signal="body_entered" from="." to="." method="_quando_entrar_portal"]

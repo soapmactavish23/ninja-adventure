@@ -1,3 +1,15 @@
 [gd_scene format=3 uid="uid://plhvk4lv6gb2"]
 
+[ext_resource type="PackedScene" uid="uid://cp6rxykcifr1k" path="res://niveis/portal.tscn" id="1_5v737"]
+[ext_resource type="PackedScene" uid="uid://dwke6o4wwiy7p" path="res://actors/characters/personagem_base.tscn" id="2_ad613"]
+
 [node name="NivelFloresta" type="Node2D" unique_id=1366776349]
+
+[node name="YSort" type="Node2D" parent="." unique_id=785582593]
+
+[node name="PortalVila" parent="YSort" unique_id=1393584200 instance=ExtResource("1_5v737")]
+_cena_alvo = "res://niveis/nivel_vila.tscn"
+posicao_alvo = Vector2(255, 17)
+
+[node name="PersonagemBase" parent="YSort" unique_id=1125852789 instance=ExtResource("2_ad613")]
+position = Vector2(0, -25)
