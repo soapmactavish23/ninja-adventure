@@ -12,4 +12,4 @@ _cena_alvo = "res://niveis/nivel_vila.tscn"
 posicao_alvo = Vector2(255, 17)
 
 [node name="PersonagemBase" parent="YSort" unique_id=1125852789 instance=ExtResource("2_ad613")]
-position = Vector2(0, -25)
+position = Vector2(0, 17)
