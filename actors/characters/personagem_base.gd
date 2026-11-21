@@ -29,6 +29,12 @@ func _ready():
 	
 	global_position = gerenciador_portais.posicao_alvo
 
+func congelar(_estado: bool) -> void:
+	set_physics_process(not _estado)
+	velocity = Vector2.ZERO
+	_animar()
+	
+
 func _physics_process(delta: float) -> void:
 	var direcao: Vector2 = Input.get_vector(
 		"mover_e", "mover_d", "mover_c", "mover_b"
@@ -85,3 +91,4 @@ func _quando_animacao_terminar(_anim_name: StringName) -> void:
 		_atacando = false
 		_pode_atacar = true
 		set_physics_process(true)
+		

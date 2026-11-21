@@ -17,6 +17,7 @@ config/icon="uid://bpft1y6y54587"
 [autoload]
 
 gerenciador_portais="*uid://104x48vcerg2"
+cena_de_transicao="*uid://bhxstol8y2si1"
 
 [display]
 
