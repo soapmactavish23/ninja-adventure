@@ -25,6 +25,7 @@ tile_map_data = PackedByteArray("AAAHAAMAAAAAAAAAAAA=")
 
 [node name="Portal" parent="Terreno/YSort" parent_id_path=PackedInt32Array(1744269888, 1852875819) index="3" unique_id=1393584200 instance=ExtResource("3_go42k")]
 position = Vector2(223, 70)
+_titulo_alvo = "Floresta    Encantada"
 posicao_alvo = Vector2(0, 17)
 
 [editable path="Terreno"]
