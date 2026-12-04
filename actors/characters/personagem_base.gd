@@ -20,6 +20,8 @@ var _atacando: bool = false
 @export var _codigo_personagem: Array[String]
 
 func _ready():
+	_prefixo_animacao = gerenciador_portais.direcao_alvo
+	
 	_textura.texture = load(
 		'res://actors/characters/' + _codigo_personagem[_personagem_selecionado] + '/spritesheet.png'
 	)
