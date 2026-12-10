@@ -5,6 +5,9 @@
 [ext_resource type="PackedScene" uid="uid://dwke6o4wwiy7p" path="res://actors/characters/personagem_base.tscn" id="3_86bup"]
 [ext_resource type="PackedScene" uid="uid://bq2y2wmvhpih3" path="res://actors/npcs/npc_base.tscn" id="3_fwhtu"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fwhtu"]
+size = Vector2(35, 20)
+
 [node name="NivelCasaVilaInicial" type="Node2D" unique_id=1805322041]
 
 [node name="TerrenoInterior" parent="." unique_id=1444170904 instance=ExtResource("1_jon4h")]
@@ -32,4 +35,9 @@ _cena_alvo = "res://niveis/nivel_vila.tscn"
 _direcao_alvo = "_b"
 posicao_alvo = Vector2(136, 88)
 
+[node name="Colisor" parent="TerrenoInterior/Portal/ColisorFisico" parent_id_path=PackedInt32Array(1393584200, 537035819) index="0" unique_id=1862982302]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_fwhtu")
+
 [editable path="TerrenoInterior"]
+[editable path="TerrenoInterior/Portal"]

@@ -27,4 +27,10 @@ offset_right = 17.0
 offset_bottom = 7.0
 color = Color(0.8789507, 0, 0.17816809, 0.65882355)
 
+[node name="ColisorFisico" type="StaticBody2D" parent="." unique_id=537035819]
+collision_layer = 2
+collision_mask = 2
+
+[node name="Colisor" type="CollisionShape2D" parent="ColisorFisico" unique_id=1862982302]
+
 [connection signal="body_entered" from="." to="." method="_quando_entrar_portal"]

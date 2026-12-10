@@ -4,6 +4,8 @@
 [ext_resource type="Script" uid="uid://ssmpjjdobsxv" path="res://actors/npcs/npc_base.gd" id="2_3w63i"]
 
 [node name="NpcBase" unique_id=1125852789 node_paths=PackedStringArray("_tempo_direcao") instance=ExtResource("1_j4vwu")]
+collision_layer = 3
+collision_mask = 3
 motion_mode = 1
 platform_on_leave = 2
 script = ExtResource("2_3w63i")
