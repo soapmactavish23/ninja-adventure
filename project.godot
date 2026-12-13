@@ -18,6 +18,7 @@ config/icon="uid://bpft1y6y54587"
 
 gerenciador_portais="*uid://104x48vcerg2"
 cena_de_transicao="*uid://bhxstol8y2si1"
+gerenciador_dialogos="*uid://cnet7iku7qwd7"
 
 [display]
 

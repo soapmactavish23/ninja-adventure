@@ -2,8 +2,12 @@
 
 [ext_resource type="PackedScene" uid="uid://dwke6o4wwiy7p" path="res://actors/characters/personagem_base.tscn" id="1_j4vwu"]
 [ext_resource type="Script" uid="uid://ssmpjjdobsxv" path="res://actors/npcs/npc_base.gd" id="2_3w63i"]
+[ext_resource type="Texture2D" uid="uid://4wb3t4u7lq5l" path="res://ui/keyboard/key_e.png" id="3_jcyep"]
 
-[node name="NpcBase" unique_id=1125852789 node_paths=PackedStringArray("_tempo_direcao") instance=ExtResource("1_j4vwu")]
+[sub_resource type="CircleShape2D" id="CircleShape2D_3w63i"]
+radius = 24.020824
+
+[node name="NpcBase" unique_id=1125852789 node_paths=PackedStringArray("_tempo_direcao", "_indicador_fala") instance=ExtResource("1_j4vwu")]
 collision_layer = 3
 collision_mask = 3
 motion_mode = 1
@@ -11,6 +15,8 @@ platform_on_leave = 2
 script = ExtResource("2_3w63i")
 _npc_selecionado = 5
 _tempo_direcao = NodePath("TempoDirecao")
+_indicador_fala = NodePath("IndicadorDeFala")
+_lista_dialogos = {}
 _personagem_selecionado = 0
 _codigo_personagem = Array[String](["boy", "inspector", "mask_frog", "master", "noble", "old_man", "princess", "samurai", "shaman", "spirit", "villager", "woman"])
 
@@ -23,4 +29,17 @@ enabled = false
 [node name="TempoDirecao" type="Timer" parent="." index="4" unique_id=36362389]
 one_shot = true
 
+[node name="AreaDeDialogo" type="Area2D" parent="." index="5" unique_id=2031689487]
+
+[node name="Colisor" type="CollisionShape2D" parent="AreaDeDialogo" index="0" unique_id=1069143411]
+position = Vector2(0, 5)
+shape = SubResource("CircleShape2D_3w63i")
+
+[node name="IndicadorDeFala" type="Sprite2D" parent="." index="6" unique_id=1785813074]
+visible = false
+position = Vector2(0, -17)
+texture = ExtResource("3_jcyep")
+
 [connection signal="timeout" from="TempoDirecao" to="." method="_quando_tempo_direcao_terminar"]
+[connection signal="body_entered" from="AreaDeDialogo" to="." method="quando_corpo_entrar"]
+[connection signal="body_exited" from="AreaDeDialogo" to="." method="quando_corpo_sair"]
