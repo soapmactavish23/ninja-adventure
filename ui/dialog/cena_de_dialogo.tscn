@@ -1,0 +1,165 @@
+[gd_scene format=3 uid="uid://bt4ygoa6sskhn"]
+
+[ext_resource type="Texture2D" uid="uid://tk4ue5ljta3q" path="res://ui/dialog/dialog_box.png" id="1_qan2p"]
+[ext_resource type="Texture2D" uid="uid://db4blsgk487rn" path="res://actors/animals/cat/faceset.png" id="2_ndwey"]
+[ext_resource type="FontFile" uid="uid://cq8gbnxn1pbll" path="res://ui/font/kurland.ttf" id="4_gpmbe"]
+[ext_resource type="Texture2D" uid="uid://dwjmu3lgwnd53" path="res://ui/dialog/choice_box.png" id="4_kkj6f"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_gpmbe"]
+font = ExtResource("4_gpmbe")
+font_size = 9
+shadow_color = Color(0, 0, 0, 0.6862745)
+shadow_offset = Vector2(0.5, 0.5)
+
+[sub_resource type="LabelSettings" id="LabelSettings_dtr0v"]
+line_spacing = 0.0
+font = ExtResource("4_gpmbe")
+font_size = 8
+font_color = Color(0.11764706, 0.11764706, 0.11764706, 1)
+shadow_offset = Vector2(0.5, 0.5)
+
+[node name="CenaDeDialogo" type="Control" unique_id=2078773119]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TexturaDeFundo" type="TextureRect" parent="." unique_id=1334002665]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -150.0
+offset_top = -64.0
+offset_right = 150.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 0
+texture = ExtResource("1_qan2p")
+
+[node name="Foto" type="TextureRect" parent="TexturaDeFundo" unique_id=2094518470]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 14.0
+offset_right = 44.0
+offset_bottom = 52.0
+texture = ExtResource("2_ndwey")
+flip_h = true
+
+[node name="Titulo" type="Label" parent="TexturaDeFundo" unique_id=1502640937]
+layout_mode = 0
+offset_left = 5.0
+offset_right = 69.0
+offset_bottom = 10.0
+text = "GATO"
+label_settings = SubResource("LabelSettings_gpmbe")
+vertical_alignment = 1
+
+[node name="Dialogo" type="Label" parent="TexturaDeFundo" unique_id=313378800]
+visible = false
+layout_mode = 0
+offset_left = 53.0
+offset_top = 16.0
+offset_right = 291.0
+offset_bottom = 50.0
+text = "Olá, esté é um dialogo para o nosso projeto do jogo.Olá, esté é um dialogo para o nosso projeto do jogo.Olá, esté é um dialogo para o nosso projeto do jogo.Olá, esté é um dialogo para o nosso projeto do jogo.Olá, esté é um dialogo para o nosso projeto do jogo."
+label_settings = SubResource("LabelSettings_dtr0v")
+autowrap_mode = 2
+
+[node name="ContainerVertical" type="VBoxContainer" parent="TexturaDeFundo" unique_id=1869377563]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 53.0
+offset_top = 14.0
+offset_right = -9.0
+offset_bottom = -6.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 2
+alignment = 1
+
+[node name="DialogoEscolha" type="Label" parent="TexturaDeFundo/ContainerVertical" unique_id=517031309]
+layout_mode = 2
+text = "Qual sua classe?"
+label_settings = SubResource("LabelSettings_dtr0v")
+
+[node name="ContainerHorizontal" type="HBoxContainer" parent="TexturaDeFundo/ContainerVertical" unique_id=48826562]
+layout_mode = 2
+
+[node name="Escolha1" type="NinePatchRect" parent="TexturaDeFundo/ContainerVertical/ContainerHorizontal" unique_id=1631893190]
+custom_minimum_size = Vector2(64, 20)
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("4_kkj6f")
+
+[node name="Texto" type="Label" parent="TexturaDeFundo/ContainerVertical/ContainerHorizontal/Escolha1" unique_id=1610651314]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -31.0
+offset_top = -4.5
+offset_right = 31.0
+offset_bottom = 4.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "MAGO"
+label_settings = SubResource("LabelSettings_dtr0v")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Escolha2" type="NinePatchRect" parent="TexturaDeFundo/ContainerVertical/ContainerHorizontal" unique_id=1318695547]
+custom_minimum_size = Vector2(64, 20)
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("4_kkj6f")
+
+[node name="Texto" type="Label" parent="TexturaDeFundo/ContainerVertical/ContainerHorizontal/Escolha2" unique_id=737325162]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -31.5
+offset_top = -4.5
+offset_right = 31.5
+offset_bottom = 4.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Guerreiro"
+label_settings = SubResource("LabelSettings_dtr0v")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Escolha3" type="NinePatchRect" parent="TexturaDeFundo/ContainerVertical/ContainerHorizontal" unique_id=1361799563]
+custom_minimum_size = Vector2(64, 20)
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("4_kkj6f")
+
+[node name="Texto" type="Label" parent="TexturaDeFundo/ContainerVertical/ContainerHorizontal/Escolha3" unique_id=48925803]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -27.5
+offset_top = -4.5
+offset_right = 27.5
+offset_bottom = 4.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Arqueiro"
+label_settings = SubResource("LabelSettings_dtr0v")
+horizontal_alignment = 1
+vertical_alignment = 1
